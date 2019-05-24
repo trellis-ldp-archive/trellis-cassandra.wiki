@@ -12,4 +12,4 @@ You can launch the built application (found in `webapp/target`) via an invocatio
 ```
 java $OPTS -jar webapp-$version-thorntail.jar webapp-$version.war
 ```
-with `OPTS` set to whatever runtime properties for configuration you may require. A pair of [thin and hollow JARs](https://dzone.com/articles/the-skinny-on-fat-thin-hollow-and-uber) are also provided.
+with `OPTS` set to [whatever runtime properties for configuration](../Configuration) you may require. A pair of [thin and hollow JARs](https://dzone.com/articles/the-skinny-on-fat-thin-hollow-and-uber) are also provided.
